@@ -1,0 +1,20 @@
+{
+  "title": "UFO Armada",
+  "world": "space",
+  "background": "space",
+  "difficulty": 1.75,
+  "goal": 2,
+  "monsters": [
+    {"kind": "ufo", "x": 0.20, "y": 0.10},
+    {"kind": "ufo", "x": 0.35, "y": 0.18},
+    {"kind": "ufo", "x": 0.50, "y": 0.26},
+    {"kind": "ufo", "x": 0.65, "y": 0.18},
+    {"kind": "ufo", "x": 0.80, "y": 0.10},
+    {"kind": "robot", "x": 0.50, "y": 0.10, "set": {"speed": 160}}
+  ],
+  "weapons": ["model.weapons.PlasmaCannon", "model.weapons.LaserGun"],
+  "items": [
+    {"type": "model.power_ups.SpeedBoots", "x": 0.30, "y": 0.70},
+    {"type": "model.power_ups.Mirror", "x": 0.70, "y": 0.70}
+  ]
+}

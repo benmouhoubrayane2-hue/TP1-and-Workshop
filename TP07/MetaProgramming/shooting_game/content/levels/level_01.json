@@ -1,0 +1,12 @@
+{
+  "title": "The Dungeon",
+  "world": "fantasy",
+  "background": "dungeon",
+  "difficulty": 1.0,
+  "goal": 2,
+  "monsters": [
+    {"kind": "zombie", "x": 0.25, "y": 0.18},
+    {"kind": "dragon", "x": 0.50, "y": 0.10},
+    {"kind": "classic", "x": 0.75, "y": 0.18}
+  ]
+}

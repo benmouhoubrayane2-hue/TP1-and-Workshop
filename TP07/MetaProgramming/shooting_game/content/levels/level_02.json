@@ -1,0 +1,14 @@
+{
+  "title": "Orbital Station",
+  "world": "space",
+  "background": "space",
+  "difficulty": 1.15,
+  "goal": 2,
+  "monsters": [
+    {"kind": "robot", "x": 0.20, "y": 0.10},
+    {"kind": "alien", "x": 0.40, "y": 0.20},
+    {"kind": "ufo",   "x": 0.60, "y": 0.20},
+    {"kind": "robot", "x": 0.80, "y": 0.10}
+  ],
+  "rewards": [{"x": 0.15, "y": 0.75}]
+}
