@@ -1,0 +1,14 @@
+{
+  "name": "fantasy",
+  "backgrounds": ["dungeon", "forest"],
+  "monsters": {
+    "zombie": "model.new_monsters.Zombie",
+    "dragon": "model.new_monsters.Dragon",
+    "classic": ["model.monster.Monster", "model.monster_types.FastMonster",
+                "model.monster_types.StrongMonster", "model.monster_types.FlyingMonster",
+                "model.monster_types.ImmobileMonster", "model.monster_types.TurretMonster",
+                "model.monster_types.ShieldedMonster"]
+  },
+  "weapons": ["model.weapons.MagicWand", "model.weapons.FireStaff"],
+  "reward": "model.rewards.HealthPotion"
+}

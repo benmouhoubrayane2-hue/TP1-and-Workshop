@@ -1,0 +1,68 @@
+{
+  "title": "How to play",
+  "level": {
+    "title": "Training Ground",
+    "world": "fantasy",
+    "background": "dungeon",
+    "goal": 99,
+    "monsters": [
+      {
+        "kind": "zombie",
+        "x": 0.391,
+        "y": 0.32,
+        "set": {
+          "strengthen": 20,
+          "speed": 0
+        }
+      },
+      {
+        "kind": "zombie",
+        "x": 0.5,
+        "y": 0.32,
+        "set": {
+          "strengthen": 20,
+          "speed": 0
+        }
+      },
+      {
+        "kind": "zombie",
+        "x": 0.609,
+        "y": 0.32,
+        "set": {
+          "strengthen": 20,
+          "speed": 0
+        }
+      }
+    ]
+  },
+  "steps": [
+    {"say": "Welcome to Wizard vs Monsters! This demo shows how to play.", "for": 3},
+    {"say": "Move with the arrows or Z Q S D", "do": "move_player", "args": [[-1, 0]], "for": 0.8},
+    {"do": "move_player", "args": [[1, 0]], "for": 1.6},
+    {"do": "move_player", "args": [[-1, 0]], "for": 0.8},
+    {"do": "move_player", "args": [[0, -1]], "for": 0.3},
+    {"do": "move_player", "args": [[0, 0]]},
+    {"say": "Hold Space to fire where you face", "do": "set_trigger", "args": [true], "for": 2.5},
+    {"say": "Press 1, 2 or Tab to change weapon", "do": "switch_weapon", "args": [1], "for": 2},
+    {"do": "set_trigger", "args": [false]},
+    {"say": "Walk on a star: invincible for one minute", "do": "drop_item", "args": ["model.power_ups.Star", -160, 0], "for": 0.6},
+    {"do": "move_player", "args": [[-1, 0]], "for": 0.5},
+    {"do": "move_player", "args": [[0, 0]], "for": 1.5},
+    {"say": "A mirror gives you two copies that move and fire with you", "do": "drop_item", "args": ["model.power_ups.Mirror", 160, 0], "for": 0.6},
+    {"do": "move_player", "args": [[1, 0]], "for": 0.5},
+    {"do": "move_player", "args": [[0, 0]]},
+    {"do": "move_player", "args": [[0, -1]], "for": 0.05},
+    {"do": "move_player", "args": [[0, 0]]},
+    {"do": "set_trigger", "args": [true], "for": 3},
+    {"do": "set_trigger", "args": [false]},
+    {"say": "Press 3, 4 or 5 to call a monster, then M: a 2nd player drives it", "do": "summon", "args": ["dragon"]},
+    {"do": "join_second_player", "for": 1.5},
+    {"say": "Player 2 moves with the arrows and fires with Enter"},
+    {"do": "move_second_player", "args": [[0, 1]], "for": 1.0},
+    {"do": "move_second_player", "args": [[0, 0]]},
+    {"do": "set_second_trigger", "args": [true], "for": 1.5},
+    {"do": "set_second_trigger", "args": [false]},
+    {"do": "leave_second_player", "for": 0.5},
+    {"say": "Reach the goal of each level. Good luck!", "for": 3}
+  ]
+}

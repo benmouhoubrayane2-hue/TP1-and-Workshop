@@ -1,0 +1,11 @@
+{
+  "name": "space",
+  "backgrounds": ["space"],
+  "monsters": {
+    "robot": "model.new_monsters.Robot",
+    "alien": "model.space_monsters.Alien",
+    "ufo": "model.space_monsters.Ufo"
+  },
+  "weapons": ["model.weapons.LaserGun", "model.weapons.PlasmaCannon"],
+  "reward": "model.rewards.EnergyCell"
+}

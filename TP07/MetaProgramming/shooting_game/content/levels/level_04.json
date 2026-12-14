@@ -1,0 +1,17 @@
+{
+  "title": "Asteroid Belt",
+  "world": "space",
+  "background": "space",
+  "difficulty": 1.45,
+  "goal": 2,
+  "monsters": [
+    {"kind": "robot", "x": 0.17, "y": 0.10},
+    {"kind": "alien", "x": 0.33, "y": 0.10},
+    {"kind": "ufo",   "x": 0.50, "y": 0.10},
+    {"kind": "robot", "x": 0.67, "y": 0.10},
+    {"kind": "alien", "x": 0.83, "y": 0.10},
+    {"kind": "alien", "x": 0.50, "y": 0.26}
+  ],
+  "rewards": [{"x": 0.15, "y": 0.75}, {"x": 0.85, "y": 0.75}, {"x": 0.50, "y": 0.55}],
+  "items": [{"type": "model.power_ups.Mirror", "x": 0.50, "y": 0.70}]
+}

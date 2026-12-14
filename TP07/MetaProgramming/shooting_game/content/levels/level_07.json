@@ -1,0 +1,18 @@
+{
+  "title": "Zombie Horde",
+  "world": "fantasy",
+  "background": "forest",
+  "difficulty": 1.9,
+  "goal": 4,
+  "monsters": [
+    {"kind": "zombie", "x": 0.15, "y": 0.10},
+    {"kind": "zombie", "x": 0.35, "y": 0.10},
+    {"kind": "zombie", "x": 0.55, "y": 0.10},
+    {"kind": "zombie", "x": 0.75, "y": 0.10},
+    {"kind": "zombie", "x": 0.25, "y": 0.25},
+    {"kind": "zombie", "x": 0.45, "y": 0.25},
+    {"kind": "zombie", "x": 0.65, "y": 0.25},
+    {"kind": "zombie", "x": 0.85, "y": 0.25}
+  ],
+  "items": [{"type": "model.power_ups.Mirror", "x": 0.50, "y": 0.60}]
+}
